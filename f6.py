@@ -1,1 +1,0 @@
-print("This is f6.py master branch")
